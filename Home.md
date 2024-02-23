@@ -8,7 +8,7 @@ Welcome to the LED-Poi wiki!
 
     **2** - Picture Mode 
 
-    **3** - Battery Level
+    **3** - Battery Level / Signal Strength Test
 
 
 2. byte: receiver_id
@@ -26,6 +26,6 @@ Control LED Pois manually by sending Hue Saturation Value (HSV) to each receiver
 
 Control LED Pois by sending picture number, brightness and velocity values.
 
-## Battery Level
+## Battery Level and Signal Strength Test
 
-Send empty message and receive voltage values 
+Send empty message, count ACKs and read voltage values from ACK Payload.
