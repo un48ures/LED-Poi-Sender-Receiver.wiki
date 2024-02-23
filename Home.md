@@ -1,9 +1,9 @@
 Welcome to the LED-Poi wiki!
 
 # Protocol
-    byte mode;
-    byte receiver_id;
-    byte picture_hue;
-    byte saturation;
-    byte value_brightness;
-    byte velocity;
+    byte1 mode;
+    byte2 receiver_id;
+    byte3 picture_hue;
+    byte4 saturation;
+    byte5 value_brightness;
+    byte6 velocity;
