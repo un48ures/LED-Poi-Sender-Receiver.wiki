@@ -18,6 +18,14 @@ Welcome to the LED-Poi wiki!
 6. byte: velocity
 
 # Functions
-1. Video Light Mode (HSV)
-2. Picture Mode
-3. Battery Level
+## Video Light Mode (HSV)
+    
+Control LED Pois manually by sending Hue Saturation Value (HSV) to each receiver individually.
+
+## Picture Mode
+
+Control LED Pois by sending picture number, brightness and velocity values.
+
+## Battery Level
+
+Send empty message and receive voltage values 
