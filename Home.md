@@ -22,10 +22,11 @@ Welcome to the LED-Poi wiki!
 
 ## Message - Arduino/Sender -> LED Poi (Teensy)
 
-1. byte: picture_hue
-2. byte: saturation
-3. byte: value_brightness
-4. byte: velocity
+1. byte: mode
+2. byte: picture_hue
+3. byte: saturation
+4. byte: value_brightness
+5. byte: velocity
 
 # Functions
 ## Video Light Mode (HSV)
