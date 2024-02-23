@@ -2,12 +2,12 @@ Welcome to the LED-Poi wiki!
 
 # Protocol
 Message:
-1. mode
-2. receiver_id
-3. picture_hue
-4. saturation
-5. value_brightness
-6. velocity
+1. byte: mode
+2. byte: receiver_id
+3. byte: picture_hue
+4. byte: saturation
+5. byte: value_brightness
+6. byte: velocity
 
 # Functions
 1. Battery Level
