@@ -1,9 +1,15 @@
 Welcome to the LED-Poi wiki!
 
 # Protocol
-     byte1 mode
-     byte2 receiver_id
-     byte3 picture_hue
-     byte4 saturation
-     byte5 value_brightness
-     byte6 velocity
+Message:
+1. mode
+2. receiver_id
+3. picture_hue
+4. saturation
+5. value_brightness
+6. velocity
+
+# Functions
+1. Battery Level
+2. Video Light Mode (HSV)
+3. Picture Mode
