@@ -1,7 +1,7 @@
 Welcome to the LED-Poi wiki!
 
 # Protocol
-## Message
+## Message - PC -> Arduino/Sender
 1. byte: mode
 
 
@@ -19,6 +19,13 @@ Welcome to the LED-Poi wiki!
 4. byte: saturation
 5. byte: value_brightness
 6. byte: velocity
+
+## Message - Arduino/Sender -> LED Poi (Teensy)
+
+1. byte: picture_hue
+2. byte: saturation
+3. byte: value_brightness
+4. byte: velocity
 
 # Functions
 ## Video Light Mode (HSV)
