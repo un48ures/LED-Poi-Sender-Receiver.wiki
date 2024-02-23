@@ -18,6 +18,6 @@ Welcome to the LED-Poi wiki!
 6. byte: velocity
 
 # Functions
-1. Battery Level
-2. Video Light Mode (HSV)
-3. Picture Mode
+1. Video Light Mode (HSV)
+2. Picture Mode
+3. Battery Level
