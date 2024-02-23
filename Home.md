@@ -4,7 +4,10 @@ Welcome to the LED-Poi wiki!
 ## Message
 1. byte: mode
 
-    **1** - Video Light Mode 
+
+    **0** - Video Light Mode Manual (HW Buttons)
+
+    **1** - Video Light Mode Remote (Serial Cmds)
 
     **2** - Picture Mode 
 
